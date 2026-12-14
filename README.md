@@ -89,14 +89,12 @@ const jealeus = {
 
 
 
-## 🎧 Recently Played on Spotify
+## 🎧 Now Playing on Spotify
 
 <div align="center">
-  <img
-    src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=315o64vsynlzkrl2zvwzkbcj5u6e"
-    alt="Spotify Recently Played"
-    width="420"
-  />
+
+[![Spotify Now Playing](https://spotibadge.vercel.app/api/now-playing/.eJwVzk1PgzAcgPHv0rMm-6-veEPJXpBVNoxMLoS2sGEskIKmaPzusttz-B2eX-TQAwqPYWSiXT74y8tT-PbNWPfsaTUw6NvC_Jz7Q6-Le2iquJWb-Ziln8XJssZvv8QqEtL6uTuPLNkOIQU3ydP1sskO6drJch_nSaZ9XXYS3j_knO5dHo_cvWpIS2UfJSbJ0NppRHfILCe2dtOSul2acBpgzRUnZEWYVgEDoIYCxZwyRqqbG28OjBJGqEapgIi6VgAqwGuBhaBCcY3-_gE9kkX4.iJKP-47wy9y2QJXe8Zp-DBP_4Hk.svg?content_size=small&background_type=color&border_color=ffffff&background_color=181414&width=540&height=135&show_status=true)](https://spotibadge.vercel.app/redirect/.eJwVzk1PgzAcgPHv0rMm-6-veEPJXpBVNoxMLoS2sGEskIKmaPzusttz-B2eX-TQAwqPYWSiXT74y8tT-PbNWPfsaTUw6NvC_Jz7Q6-Le2iquJWb-Ziln8XJssZvv8QqEtL6uTuPLNkOIQU3ydP1sskO6drJch_nSaZ9XXYS3j_knO5dHo_cvWpIS2UfJSbJ0NppRHfILCe2dtOSul2acBpgzRUnZEWYVgEDoIYCxZwyRqqbG28OjBJGqEapgIi6VgAqwGuBhaBCcY3-_gE9kkX4.iJKP-47wy9y2QJXe8Zp-DBP_4Hk)
+
 </div>
 
 ## 🤝 Connect With Me
