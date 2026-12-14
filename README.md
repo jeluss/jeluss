@@ -92,21 +92,11 @@ const jealeus = {
 </div>
 
 
-## 🎧 Now Playing on Spotify
+## 🎧 Recently Played on Spotify
 
 <div align="center">
 
-<a href="https://spotify-github-profile.kittinanx.com/api/login">
-  <img src="https://img.shields.io/badge/Connect%20Spotify-Authorize%20account-1ED760?style=for-the-badge&logo=spotify&logoColor=white" alt="Connect Spotify account" />
-</a>
-
-<br/><br/>
-
-<a href="https://open.spotify.com/user/315o64vsynlzkrl2zvwzkbcj5u6e">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=315o64vsynlzkrl2zvwzkbcj5u6e&cover_image=true&theme=spotify-embed&show_offline=true&background_color=0D1117&interchange=false&profanity=false&bar_color=6366F1&bar_color_cover=false&mode=dark" alt="Jeâleus Spotify Now Playing" width="420" />
-</a>
-
-<a href="https://open.spotify.com/user/315o64vsynlzkrl2zvwzkbcj5u6e">Open my Spotify profile</a>
+[![Recently Played on Spotify](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=315o64vsynlzkrl2zvwzkbcj5u6e&theme=tokyonight&count=3&width=320&unique=1&footer=wave&profile=off&username=off&avatar=0&time=1&now_playing=1&progress=1&art=1&logo=1&radius=12)](https://open.spotify.com/user/315o64vsynlzkrl2zvwzkbcj5u6e)
 
 </div>
 
