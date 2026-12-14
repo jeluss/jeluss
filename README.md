@@ -87,17 +87,16 @@ const jealeus = {
   </a>
 </div>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jeluss&theme=github_dark" alt="GitHub contribution graph and profile summary" width="100%" />
-</div>
 
 
 ## 🎧 Recently Played on Spotify
 
 <div align="center">
-
-[![Recently Played on Spotify](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=315o64vsynlzkrl2zvwzkbcj5u6e&theme=tokyonight&count=3&width=320&unique=1&footer=wave&profile=off&username=off&avatar=0&time=1&now_playing=1&progress=1&art=1&logo=1&radius=12)](https://open.spotify.com/user/315o64vsynlzkrl2zvwzkbcj5u6e)
-
+  <img
+    src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=315o64vsynlzkrl2zvwzkbcj5u6e"
+    alt="Spotify Recently Played"
+    width="420"
+  />
 </div>
 
 ## 🤝 Connect With Me
